@@ -1,5 +1,5 @@
 team: svaren-uni
-project: UNET
+project: shg-cnn
 dir: /tmp/wandb
 img_path: /staging/s/svaren/synthetic_ML/images/
 batchsize: 128
